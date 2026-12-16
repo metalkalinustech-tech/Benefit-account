@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d26">
+  <link href="tesla.jpg" rel="icon" type="image/png">
+  <title>Tesla Beneficiary Holder Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="notice"><span class="notice-dot"></span> ACCOUNT  ·Affiliated with, sponsored by Tesla, Inc. · A benefit offer or payment guarantee</div>
+  <header class="site-header">
+    <a href="#home" class="brand" aria-label="Tesla Beneficiary Holder home"><span class="brand-mark">T</span><span>Tesla<span class="brand-light"> Beneficiary Holder</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#home" data-page="home">Home</a><a href="#program" data-page="program">The program</a><button class="nav-help" type="button" data-info="help">Help</button><button class="nav-help" type="button" data-info="contact">Contact Admin</button></nav>
+    <div class="header-actions"><button class="btn btn-quiet" data-go="login">Log in</button><button class="btn btn-dark" data-go="login">Get started <span>↗</span></button></div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="page active" id="home" aria-labelledby="hero-title">
+      <div class="hero-wrap">
+        <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT BENEFICIARY CONCEPT</div>
+          <p class="hero-announcement">Financial Support for Individuals from Tesla company Beneficiary.</p>
+          <h1 id="hero-title">A little more<br>room to <em>thrive.</em></h1>
+          <p class="hero-text">Explore a Tesla company beneficiary program designed to show how clear, dependable support could look over time.</p>
+          <div class="hero-actions"><button class="btn btn-dark btn-large" data-go="login">Access account <span>↗</span></button><button class="text-link" data-go="program"><span class="play-icon">↓</span> How the program works</button></div>
+          <div class="hero-footnote"><span class="lock-icon">◇</span>  Experience ·applications are submitted</div>
+        </div>
+        <div class="hero-art photo-art" aria-label="Group photo supplied for the sample beneficiary website">
+          <img class="beneficiary-photo" src="beneficiaries.jpg" alt="Group of people representing potential beneficiaries">
+          <div class="photo-caption">Illustrative image · Independent,  A Tesla program</div>
+        </div>
+      </div>
+      <div class="stats-row"><div class="stat"><span class="stat-icon">↗</span><div><strong>$10,000</strong><small>Sample monthly amount</small></div></div><div class="stat"><span class="stat-icon">◷</span><div><strong>5 years</strong><small>Sample benefit duration</small></div></div><div class="stat"><span class="stat-icon">◎</span><div><strong>One clear view</strong><small>Understand the concept</small></div></div><div class="stat-note"> Tesla affiliation or verified offer.<br>Eligibility and terms require confirmation from the company.</div></div>
+      <section class="why-section" id="program"><div class="section-intro"><span class="eyebrow">BUILT AROUND CLARITY</span><h2>Support should feel<br><em>straightforward.</em></h2><p>This account shows  a company could introduce and explain a beneficiary benefit program.</p></div><div class="feature-grid"><article class="feature"><span class="feature-num">01</span><h3>See the outline</h3><p>Review the amount and duration in one easy-to-read place.</p></article><article class="feature"><span class="feature-num">02</span><h3>Share your details</h3><p>Try the registration form. Your information.</p></article><article class="feature"><span class="feature-num">03</span><h3>Stay informed</h3><p>A real program would share eligibility, approval, and payment terms directly.</p></article></div></section>
+      <section class="cta-band"><div><span class="eyebrow">TAKE A LOOK AROUND</span><h2>Start with the experience.</h2></div><button class="btn btn-light btn-large" data-go="login">Access your account <span>↗</span></button></section>
+    </section>
+    <section class="page form-page" id="login" aria-labelledby="login-title"><div class="form-aside login-aside"><a href="#home" class="brand brand-white"><span class="brand-mark">T</span><span>Tesla<span class="brand-light"> Beneficiary Holder</span></span></a><div class="aside-content"><span class="eyebrow">WELCOME BACK</span><h2>Dashboard<br>access is<br><em>one step away.</em></h2><p>Enter the Access key to login your account  dashboard.</p><div class="aside-detail"><span>✳</span><span>Private by design<br><strong></strong></span></div></div><div class="aside-bottom"> EXPERIENCE · A REAL BENEFITS OFFERED</div></div><div class="form-panel"><button class="back-link" data-go="home">← Back to home</button><div class="form-box"><span class="eyebrow"> ACCESS</span><h1 id="login-title">Access your account.</h1><p class="form-sub">Enter the Access key TELA-1234 to continue.</p><form id="login-form"><label>Beneficiary Key<input required name="beneficiaryKey" type="text" autocomplete="off" placeholder="Enter Access key TELA-1234" id="accessKey"></label><button class="btn btn-dark submit-btn" type="submit" id="access_btn">Access your Account <span>↗</span></button><p class="form-switch">Don’t have a beneficiary key? <button type="button" class="inline-link" data-info="contact"><a href="https://t.me/TSLSpaceX_Investment">Contact Admin</a></button></p><div class="demo-note"><span>ⓘ</span> Access key TELA-1234 opens the  dashboard. a real keys are accepted, stored, or sent.</div></form></div></div></section>
+    <section class="page dashboard-page" id="dashboard"><div class="dashboard-head"><div><span class="eyebrow"> MEMBER AREA</span><h1 id="dashboard-greeting">Welcome.</h1></div><button class="btn btn-quiet" id="logout">benefit</button></div><div class="dashboard-notice"><strong>Independent.</strong> balance money, benefit has been approved, and  withdrawals or transfers can be made. Affiliated with Tesla, Inc.</div>
+      <div class="dash-layout"><aside class="dash-sidebar" aria-label="Dashboard sections"><button class="dash-tab selected" data-section="benefit-panel">◈ <span>Benefit account</span></button><button class="dash-tab" data-section="wallet-panel">▣ <span>Wallet</span></button><button class="dash-tab" data-section="profile-panel">◎ <span>Profile</span></button><button class="dash-tab" data-section="settings-panel">⚙ <span>Settings</span></button></aside>
+      <div class="dash-content"><section class="dash-panel selected" id="benefit-panel"><div class="dash-panel-head"><div><span class="eyebrow">ILLUSTRATIVE BENEFIT ACCOUNT</span><h2>Benefit overview</h2></div><span class="demo-tag"></span></div><div class="balance-card"><div><span>Account balance</span><strong>$5,000</strong><small> withdrawable</small></div><span class="balance-symbol">$</span></div><div class="dash-actions"><div><small>Monthly benefit</small><strong>$10,000</strong></div><div><small>Program duration</small><strong>5 years</strong></div><div><small>Remaining time</small><strong>Illustrative · 5 years</strong></div></div><button class="btn withdraw-btn" id="withdraw">Withdraw funds <span>↗</span></button><p class="withdraw-caption">Payment service are connected.</p></section>
+        <section class="dash-panel" id="wallet-panel"><div class="dash-panel-head"><div><span class="eyebrow"> WALLET</span><h2>Wallet</h2></div><span class="demo-tag"></span></div><div class="empty-wallet"><span class="wallet-icon">▣</span><h3>No payment methods connected</h3><p>This account allow collect or store bank or card details.</p></div></section>
+        <section class="dash-panel" id="profile-panel"><div class="dash-panel-head"><div><span class="eyebrow"> ACCOUNT</span><h2>Your profile</h2></div><span class="demo-tag">LOCAL</span></div><div class="profile-card"><span class="profile-avatar" id="profile-avatar">?</span><div><strong id="profile-name"> member</strong><small id="profile-email">Email is not shown</small></div></div><p class="profile-help">Profile details come from the  account .</p></section>
+        <section class="dash-panel" id="settings-panel"><div class="dash-panel-head"><div><span class="eyebrow">PREFERENCES</span><h2>Settings</h2></div><span class="demo-tag">LOCAL</span></div><div class="setting-row"><div><strong>Account</strong><small>Beneficiary only</small></div><button class="btn btn-quiet" id="clear-demo">Clear  account</button></div><div class="setting-row"><div><strong>Privacy reminder</strong><small> password or financial information.</small></div></div></section>
+      </div></div><button class="text-link dash-home-link" data-go="home">← Return to home</button></section>
+  </main>
+  <footer class="site-footer"><a href="#home" class="brand"><span class="brand-mark">T</span><span>Tesla<span class="brand-light"> Beneficiary Holder</span></span></a><p>Affiliated with Tesla, Inc. a real benefit or payment commitment is represented.</p><span>© <span id="year"></span> Independent</span></footer>
+  <dialog class="info-dialog" aria-labelledby="info-title"><button class="dialog-close" type="button" aria-label="Close">×</button><span class="eyebrow">TESLA BENEFICIARY HOLDER · INDEPENDENT </span><h2 id="info-title"></h2><p class="dialog-copy"></p><button class="btn btn-dark dialog-ok" type="button">Got it</button></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+
+      <script>
+      var accessKeyInput = document.getElementById('accessKey');
+      var accessBtn = document.getElementById('access_btn');
+      accessBtn.addEventListener('click', function(event) {
+        event.preventDefault();
+        var enteredKey = accessKeyInput.value.trim();
+        if (enteredKey === 'TELA1234') {
+          // Redirect to dashboard or show success message
+          document.location = 'dashboard.html'; // Assuming you have a dashboard.html page
+        } else {
+          alert('Invalid Access Key. Please try again.');
+        }
+      });
+    </script>
+
+
+</body>
+</html>
+
+
